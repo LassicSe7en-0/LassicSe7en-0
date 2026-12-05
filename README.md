@@ -22,11 +22,6 @@ I'm a robotics student who likes understanding how things work, from the lines o
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### 🎯 Goals
-- Build my first [robot / project idea]
-- Share my projects and progress here
-- [Your goal, e.g. join a robotics competition]
-
 ---
 
 *Every commit is progress.* 🚀
