@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋🤖
+# Hi, I'm Mario Alberto 👋🤖
 
 **Robotics student from Mexico 🇲🇽 · Learning by building · Exploring code & circuits**
 
